@@ -1,0 +1,24 @@
+{
+    "changelog":  "Trigger Bot Recoded; Bug Fixes!",
+    "version":  "1.0.2",
+    "files":  [
+                  {
+                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
+                      "name":  "base.exe",
+                      "sha256":  "fd8e5fc409daad68ed5139fc54755e4666a30afc3eb83909d17abf89dd8affef"
+                  },
+                  {
+                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/kdmapper.exe",
+                      "name":  "kdmapper.exe",
+                      "sha256":  "fbab826053902cba855761aa877d4ed4303708ef4f6519b50e850fc1e83d70c1"
+                  },
+                  {
+                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/egor.sys",
+                      "name":  "egor.sys",
+                      "sha256":  "ef929837d33b7c6310c4d690e3dde12e55ba8acd84cd2cd3b42fbe67a97a3627"
+                  }
+              ],
+    "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
+    "loaderSha256":  "575bc36db2d1800ecc699648284abd293b00be8066aa6057ffe9b8c438e0ffd8",
+    "mandatory":  true
+}
