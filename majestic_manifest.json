@@ -1,6 +1,6 @@
 {
-    "changelog":  "New Bypasses",
-    "version":  "1.0.10",
+    "changelog":  "Bug fixes \u0026 Triggerbot update",
+    "version":  "1.1.1",
     "files":  [
                   {
                       "localName":  "LEGO® Harry Potter Years 1-4.exe",
@@ -10,6 +10,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxmajestic-setup.exe",
-    "loaderSha256":  "04a3235c43701b767332c0b59cde5ba932f0b8710c95e504c3a4d59b2a057e18",
+    "loaderSha256":  "12c3d1374f4423271e9dff2eddf926022325232eacc40f1d0bb113fb5ac8657f",
     "mandatory":  true
 }
