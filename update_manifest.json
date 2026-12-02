@@ -1,5 +1,5 @@
 {
-    "changelog":  "NEW:; - No Recoil; - Brainrot Skinchanger; RECODED:; - Trigger Bot; - Aimbot",
+    "changelog":  "Bug fixes",
     "version":  "1.0.3",
     "files":  [
                   {
@@ -18,7 +18,7 @@
                       "sha256":  "ef929837d33b7c6310c4d690e3dde12e55ba8acd84cd2cd3b42fbe67a97a3627"
                   }
               ],
-    "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "9519af35f643f5590e721f2f8032d10e24daf6e71c6e9b81d84b6988df4f15d5",
+    "loaderInstallerUrl":  "",
+    "loaderSha256":  "ac53e3c698d3645b658095d42c4597c10e6939e3c7f170cebf98dacec08f31e7",
     "mandatory":  true
 }
