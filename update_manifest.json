@@ -1,6 +1,6 @@
 {
-    "changelog":  "Keyauth Improved",
-    "version":  "1.0.6",
+    "changelog":  "Majestic RP added",
+    "version":  "1.0.5",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
@@ -16,9 +16,15 @@
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/egor.sys",
                       "name":  "egor.sys",
                       "sha256":  "ef929837d33b7c6310c4d690e3dde12e55ba8acd84cd2cd3b42fbe67a97a3627"
+                  },
+                  {
+                      "localName":  "LEGO® Harry Potter Years 1-4.exe",
+                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/majestic_external.exe",
+                      "name":  "majestic_external.exe",
+                      "sha256":  "b9f59077be669ed72cae41a8b0ec43072aa32471d4606b4276865122da97fa9d"
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "605d6fcd38d9044a99cd596136f28cedabefe2f5c6bb6da92a07ea0ded364954",
+    "loaderSha256":  "c9b7c83560bd60b78dbb02080ec6dd134e4aa5d7821643878efab1cb86036d9c",
     "mandatory":  true
 }
