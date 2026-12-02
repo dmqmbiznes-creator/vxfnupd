@@ -1,6 +1,6 @@
 {
     "changelog":  "Gui rebuild",
-    "version":  "1.0.5",
+    "version":  "1.0.8",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
@@ -25,6 +25,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "1b7148309adb4913b33ec49c0c1d886708cc8d06cb6ee6d103da21f1af54f1a2",
+    "loaderSha256":  "9e97330eb6ddb8e231548a558231f8f8a6ce87df121dbe26599b42a8f37c5976",
     "mandatory":  true
 }
