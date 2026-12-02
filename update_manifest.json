@@ -24,7 +24,7 @@
                       "sha256":  "b9f59077be669ed72cae41a8b0ec43072aa32471d4606b4276865122da97fa9d"
                   }
               ],
-    "loaderInstallerUrl":  "",
-    "loaderSha256":  "a11544b1ad6b169a651f01793389b01770de920cf421e78ab73a68bd9157f96f",
+    "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
+    "loaderSha256":  "1b7148309adb4913b33ec49c0c1d886708cc8d06cb6ee6d103da21f1af54f1a2",
     "mandatory":  true
 }
