@@ -1,11 +1,11 @@
 {
-    "changelog":  "Trigger Bot Recoded; Bug Fixes!",
-    "version":  "1.0.2",
+    "changelog":  "NEW:; - No Recoil; - Brainrot Skinchanger; RECODED:; - Trigger Bot; - Aimbot",
+    "version":  "1.0.3",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
                       "name":  "base.exe",
-                      "sha256":  "fd8e5fc409daad68ed5139fc54755e4666a30afc3eb83909d17abf89dd8affef"
+                      "sha256":  "24184c4600bde3ff19ebf458d31f9502b593c13269bf5c99a1981beb6de1df4c"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/kdmapper.exe",
@@ -19,6 +19,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "575bc36db2d1800ecc699648284abd293b00be8066aa6057ffe9b8c438e0ffd8",
+    "loaderSha256":  "9519af35f643f5590e721f2f8032d10e24daf6e71c6e9b81d84b6988df4f15d5",
     "mandatory":  true
 }
