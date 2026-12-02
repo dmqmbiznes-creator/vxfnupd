@@ -1,11 +1,11 @@
 {
-    "changelog":  "fixes",
-    "version":  "1.0.0",
+    "changelog":  "Bug Fixes",
+    "version":  "1.0.5",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
                       "name":  "base.exe",
-                      "sha256":  "24184c4600bde3ff19ebf458d31f9502b593c13269bf5c99a1981beb6de1df4c"
+                      "sha256":  "84a1ef9834f4d424e1019183b5cd6be665a41e08a72be19dfa01be6118cec729"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/kdmapper.exe",
@@ -19,6 +19,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "347329a4cd381115bf33ac549e148e91321a018e19608a766ba8c0447d382bc3",
+    "loaderSha256":  "b5d86c0a62e81800c24716e54eaf6e683104943f9eb278bcdaee0854588f0208",
     "mandatory":  true
 }
