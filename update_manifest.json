@@ -1,30 +1,29 @@
 {
-    "changelog":  "Gui rebuild",
-    "version":  "1.0.8",
+    "changelog":  "New Bypasses",
+    "version":  "1.0.10",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
                       "name":  "base.exe",
-                      "sha256":  "84a1ef9834f4d424e1019183b5cd6be665a41e08a72be19dfa01be6118cec729"
+                      "sha256":  "aa0af17c835513508ab8299d34b665751a7c20a72990c8817864379183c378bb"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/kdmapper.exe",
                       "name":  "kdmapper.exe",
-                      "sha256":  "fbab826053902cba855761aa877d4ed4303708ef4f6519b50e850fc1e83d70c1"
+                      "sha256":  "339375a489c77b9bf304a2a1c4e921fe617dbdd0d5d7787c00ce260c131fdf04"
                   },
                   {
-                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/egor.sys",
-                      "name":  "egor.sys",
-                      "sha256":  "ef929837d33b7c6310c4d690e3dde12e55ba8acd84cd2cd3b42fbe67a97a3627"
+                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/driver.sys",
+                      "name":  "driver.sys",
+                      "sha256":  "f8035b88f94485e2e31ee7778d6850ffefcd56a0804a92ff9a2eb3299c3c0061"
                   },
                   {
-                      "localName":  "LEGO® Harry Potter Years 1-4.exe",
-                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/majestic_external.exe",
-                      "name":  "majestic_external.exe",
-                      "sha256":  "b9f59077be669ed72cae41a8b0ec43072aa32471d4606b4276865122da97fa9d"
+                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/iqvw64e.sys",
+                      "name":  "iqvw64e.sys",
+                      "sha256":  "2d2c7ee9547738a8a676ab785c151e8b48ed40fe7cf6174650814c7f5f58513b"
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "9e97330eb6ddb8e231548a558231f8f8a6ce87df121dbe26599b42a8f37c5976",
+    "loaderSha256":  "e6eacf745f6b09505e9061a0ed8c9362764ddfcc40cdf4f952d409596f8e4a5b",
     "mandatory":  true
 }
