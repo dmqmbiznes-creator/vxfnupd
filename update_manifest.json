@@ -1,6 +1,6 @@
 {
-    "changelog":  "Bug fixes",
-    "version":  "1.0.3",
+    "changelog":  "Bug FIxes new modules",
+    "version":  "1.0.4",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
@@ -19,6 +19,6 @@
                   }
               ],
     "loaderInstallerUrl":  "",
-    "loaderSha256":  "ac53e3c698d3645b658095d42c4597c10e6939e3c7f170cebf98dacec08f31e7",
+    "loaderSha256":  "c6dc2443917eda4a142c8841426888e541b378775bab9a1ad80ac1a541f9d1fd",
     "mandatory":  true
 }
