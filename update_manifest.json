@@ -1,11 +1,11 @@
 {
-    "changelog":  "New Bypasses",
-    "version":  "1.0.10",
+    "changelog":  "Bug fixes \u0026 Triggerbot update",
+    "version":  "1.1.1",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
                       "name":  "base.exe",
-                      "sha256":  "aa0af17c835513508ab8299d34b665751a7c20a72990c8817864379183c378bb"
+                      "sha256":  "37949eb2a544e116bb5cb353e0ea7e2bebf630b8856e6861f454023ffd2d5994"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/kdmapper.exe",
@@ -24,6 +24,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "e6eacf745f6b09505e9061a0ed8c9362764ddfcc40cdf4f952d409596f8e4a5b",
+    "loaderSha256":  "cd1468932aaed0c27aad19d83c4cabded25534340c350f986b37b6c7c8df06fe",
     "mandatory":  true
 }
