@@ -1,0 +1,15 @@
+{
+    "changelog":  "New Bypasses",
+    "version":  "1.0.10",
+    "files":  [
+                  {
+                      "localName":  "LEGO® Harry Potter Years 1-4.exe",
+                      "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/majestic_external.exe",
+                      "name":  "majestic_external.exe",
+                      "sha256":  "b9f59077be669ed72cae41a8b0ec43072aa32471d4606b4276865122da97fa9d"
+                  }
+              ],
+    "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxmajestic-setup.exe",
+    "loaderSha256":  "04a3235c43701b767332c0b59cde5ba932f0b8710c95e504c3a4d59b2a057e18",
+    "mandatory":  true
+}
