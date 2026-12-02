@@ -1,6 +1,6 @@
 {
-    "changelog":  "Bug Fixes",
-    "version":  "1.0.5",
+    "changelog":  "Keyauth Improved",
+    "version":  "1.0.6",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
@@ -19,6 +19,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "b5d86c0a62e81800c24716e54eaf6e683104943f9eb278bcdaee0854588f0208",
+    "loaderSha256":  "605d6fcd38d9044a99cd596136f28cedabefe2f5c6bb6da92a07ea0ded364954",
     "mandatory":  true
 }
