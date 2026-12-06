@@ -1,11 +1,11 @@
 {
-    "changelog":  "Bug fixes \u0026 Triggerbot update",
-    "version":  "1.1.1",
+    "changelog":  "New Driver ; silent aim etc",
+    "version":  "1.1.5",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
                       "name":  "base.exe",
-                      "sha256":  "37949eb2a544e116bb5cb353e0ea7e2bebf630b8856e6861f454023ffd2d5994"
+                      "sha256":  "bbf6d1493ab722b36144ff019909a090df3e75343cf818882392a89526f43882"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/kdmapper.exe",
@@ -15,7 +15,7 @@
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/driver.sys",
                       "name":  "driver.sys",
-                      "sha256":  "f8035b88f94485e2e31ee7778d6850ffefcd56a0804a92ff9a2eb3299c3c0061"
+                      "sha256":  "c84b7f121f3da4f9afbbe8c925c180fcdda1205cd9cf5fb55e122aed9ad3fc4b"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/iqvw64e.sys",
@@ -24,6 +24,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "cd1468932aaed0c27aad19d83c4cabded25534340c350f986b37b6c7c8df06fe",
+    "loaderSha256":  "5114a3f9949f763df16398e41622759f023b4d7675e549006f15d5907da506ee",
     "mandatory":  true
 }
