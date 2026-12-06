@@ -1,6 +1,6 @@
 {
-    "changelog":  "New Driver ; silent aim etc",
-    "version":  "1.1.5",
+    "changelog":  "update",
+    "version":  "1.1.6",
     "files":  [
                   {
                       "localName":  "LEGO® Harry Potter Years 1-4.exe",
@@ -10,6 +10,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxmajestic-setup.exe",
-    "loaderSha256":  "2f16812e5f4a8d82cd213bdf0e4580481e63a11c535ae8c1e6d561b6b751f19f",
+    "loaderSha256":  "0ad729afa3a245dafc5e288ab3a0c89731605a66d36e4bcdfa6236541cea270a",
     "mandatory":  true
 }
