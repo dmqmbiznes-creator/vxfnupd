@@ -1,11 +1,11 @@
 {
-    "changelog":  "update",
-    "version":  "1.1.6",
+    "changelog":  "update fps boosts etc",
+    "version":  "1.1.7",
     "files":  [
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/base.exe",
                       "name":  "base.exe",
-                      "sha256":  "bbf6d1493ab722b36144ff019909a090df3e75343cf818882392a89526f43882"
+                      "sha256":  "c35b935e6b434374c8de4813a66572646e27012235fe31724538bf23692cd16b"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/kdmapper.exe",
@@ -15,7 +15,7 @@
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/driver.sys",
                       "name":  "driver.sys",
-                      "sha256":  "2995c116c7bfaac0949cd31143979cccd7c7eb8f43515e5a19571200721616b8"
+                      "sha256":  "a451788e668ac31fe447640fe5436c9fd9f939974e185d26557bfb2f66fdf5e0"
                   },
                   {
                       "url":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/iqvw64e.sys",
@@ -24,6 +24,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxloader-setup.exe",
-    "loaderSha256":  "a9a791a86b765bf94a9aab6c66f8b24b5589b8c7af318fa25feb974f6020e645",
+    "loaderSha256":  "a657decfd4626346eb77f8c8ea17f46872b733d3e29ebe1d3549f1f5c2ed307e",
     "mandatory":  true
 }
