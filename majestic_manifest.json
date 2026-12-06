@@ -1,6 +1,6 @@
 {
-    "changelog":  "update",
-    "version":  "1.1.6",
+    "changelog":  "update fps boosts etc",
+    "version":  "1.1.7",
     "files":  [
                   {
                       "localName":  "LEGO® Harry Potter Years 1-4.exe",
@@ -10,6 +10,6 @@
                   }
               ],
     "loaderInstallerUrl":  "https://github.com/dmqmbiznes-creator/vxfnupd/releases/latest/download/vxmajestic-setup.exe",
-    "loaderSha256":  "0ad729afa3a245dafc5e288ab3a0c89731605a66d36e4bcdfa6236541cea270a",
+    "loaderSha256":  "2638f5f1e91d6be2dec20afec1fad0f85e543dc40fab0546e8c73e085d70320e",
     "mandatory":  true
 }
